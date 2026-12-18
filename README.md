@@ -1,7 +1,8 @@
 ## Nisanur Kaptan
 
-Third-year Computer Engineering student at İstanbul Bilgi University, working on applied AI/ML and data.
-I like to understand *why* a model works, not just that it does, so I measure before I claim.
+Computer engineering student at Bilgi University. I'm interested in machine learning, especially
+speech processing, NLP, computer vision and LLM applications like RAG, as well as data science.
+I've worked on stuttering detection in child speech, fine-tuning vision-language models and building backends.
 
 #### AI / ML
 
