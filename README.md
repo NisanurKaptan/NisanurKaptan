@@ -3,8 +3,6 @@
 Third-year Computer Engineering student at İstanbul Bilgi University, working on applied AI/ML and data.
 I like to understand *why* a model works, not just that it does, so I measure before I claim.
 
-Currently researching stuttering detection in child speech.
-
 #### AI / ML
 
 - [Child-Speech](https://github.com/child-stuttering-detection/Child-Speech): diarization pipeline and a WavLM baseline for stuttering detection in children
